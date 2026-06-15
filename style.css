@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #080a14; 
+    color: #f0f3f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.extension-manager {
+    background-color: #0f1222; 
+    width: 100%;
+    max-width: 1140px;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #171b30;
+    padding: 16px 24px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.main-logo-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.theme-toggle {
+    background-color: #212744;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.sun-icon-img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.8;
+}
+
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.main-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.filter-btn {
+    background-color: #1b1f38;
+    color: #8fa0dd;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.filter-btn.active {
+    background-color: #e54854; 
+    color: #ffffff;
+}
+
+.extensions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background-color: #171b30;
+    border: 1px solid #202644;
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.card-header {
+    display: flex;
+    gap: 16px;
+}
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.icon-box img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.bg-green { background-color: #cfead4; }
+.bg-blue { background-color: #cfe2fe; }
+.bg-pink { background-color: #fcdbd8; }
+.bg-purple-pink { background-color: #f7d4eb; }
+.bg-dark-purple { background-color: #d1d5f9; }
+.bg-light-blue { background-color: #cfe4fe; }
+.bg-teal { background-color: #cef5ea; }
+.bg-light-green { background-color: #cef5d6; }
+.bg-light-orange { background-color: #fde2cf; }
+
+.card-title-area {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.card-description {
+    font-size: 13px;
+    color: #8fa0dd;
+    line-height: 1.45;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #202644;
+    padding-top: 18px;
+}
+
+.remove-btn {
+    background-color: #212744;
+    color: #8fa0dd;
+    border: 1px solid #2b335c;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.remove-btn:hover {
+    background-color: #2b335c;
+    color: #ffffff;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 22px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #2a3154;
+    transition: .3s;
+    border-radius: 22px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #ffffff;
+    transition: .3s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #e54854; 
+}
+
+input:checked + .slider:before {
+    transform: translateX(22px);
+}
+
